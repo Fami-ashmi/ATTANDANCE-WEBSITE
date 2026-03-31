@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scan QR Attendance</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+
+/* Header */
+
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Container */
+
+.container{
+    width:400px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+button{
+    padding:12px 25px;
+    background:#2c3e50;
+    color:white;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#1a252f;
+}
+
+video{
+    width:100%;
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2>QR Based Attendance System</h2>
+</header>
+
+<div class="container">
+
+<h3>Scan QR Code</h3>
+
+<p>Click the button to scan the QR code for attendance.</p>
+
+<button onclick="startScan()">Start Scan</button>
+
+<br><br>
+
+<video id="preview"></video>
+
+<p id="result"></p>
+
+</div>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+<script>
+
+function startScan(){
+
+const scanner = new Html5QrcodeScanner(
+"preview",
+{ fps: 10, qrbox: 250 });
+
+scanner.render(success);
+
+}
+
+function success(decodedText){
+
+document.getElementById("result").innerHTML =
+"Attendance Marked: " + decodedText;
+
+}
+
+</script>
+
+</body>
+</html>

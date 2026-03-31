@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student QR Generator - QR Attendance</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student QR Code Generator</h1>
+        <button onclick="goHome()">Home</button>
+        <button onclick="gostudent()">Student</button>
+        
+    </header>
+
+    <div class="container">
+        <h2>Generate Your QR Code</h2>
+
+        <input type="text" id="studentName" placeholder="Enter Your Name">
+        <input type="text" id="studentId" placeholder="Enter Your Student ID">
+
+        <button onclick="generateQR()">Generate QR Code</button>
+
+        <div id="qrcode"></div>
+
+        <button id="downloadBtn" onclick="downloadQR()" style="display:none;">
+            Download QR Code
+        </button>
+    </div>
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="student.js"></script>
+
+</body>
+</html>

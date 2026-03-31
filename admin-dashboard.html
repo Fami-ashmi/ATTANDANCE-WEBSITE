@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - QR Attendance</title>
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Admin Dashboard</h1>
+       
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <!-- Main Section -->
+   <section class="dashboard-container">
+
+    <button onclick="goBack()" class="back-btn">⬅ Back</button>
+
+    <h2>Registered Students</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>ID</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Year</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable">
+        </tbody>
+    </table>
+
+</section>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

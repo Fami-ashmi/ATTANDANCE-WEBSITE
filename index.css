@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+     background-image: url("C:/Users/Surface/Documents/ATTANDANCE/neww.jpeg");
+    background-size: cover;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(117, 116, 116, 0.911);
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.buttons button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.buttons button:nth-child(1) {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.buttons button:nth-child(2) {
+    background-color: #1dd1a1;
+    color: white;
+}
+
+.buttons button:nth-child(3) {
+    background-color: #54a0ff;
+    color: white;
+}
+
+.buttons button:hover {
+    opacity: 0.8;
+}
+
+/* About Section */
+.about {
+    background: white;
+    color: black;
+    margin: 100px auto;
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0,0,0,0.3);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

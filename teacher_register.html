@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Teacher Registration</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#f4f6f9;
+}
+
+.container{
+    width:400px;
+    margin:80px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#2c3e50;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Teacher Registration</h2>
+<a href="index.html">
+<button type="button">Home</button>
+</a>
+
+<form onsubmit="return validateForm()">
+
+<label>Teacher Name</label>
+<input type="text" id="name">
+
+<label>Teacher ID</label>
+<input type="text" id="id">
+
+<label>Email</label>
+<input type="email" id="email">
+
+<label>Department</label>
+<select id="dept">
+<option value="">Select Department</option>
+<option>AI</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>ME</option>
+<option>CE</option>
+<option>EEE</option>
+</select>
+
+<label>Password</label>
+<input type="password" id="password">
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+<script>
+
+function validateForm(){
+
+var name=document.getElementById("name").value;
+var id=document.getElementById("id").value;
+var email=document.getElementById("email").value;
+var dept=document.getElementById("dept").value;
+var password=document.getElementById("password").value;
+
+if(name=="" || id=="" || email=="" || dept=="" || password==""){
+alert("Please fill all fields");
+return false;
+}
+
+alert("Teacher Registration Successful");
+
+return true;
+
+}
+
+</script>
+
+</body>
+</html>

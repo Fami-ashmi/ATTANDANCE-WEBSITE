@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login - QR Attendance System</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f6f9;
+}
+
+.container{
+width:350px;
+margin:100px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+h3{
+text-align:center;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:8px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#2c3e50;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h3>Login</h3>
+
+<form onsubmit="return loginUser()">
+
+<label>Select User</label>
+<select id="role" required>
+<option value="">Select</option>
+<option value="student">Student</option>
+<option value="teacher">Teacher</option>
+<option value="admin">Admin</option>
+</select>
+
+<label>User ID</label>
+<input type="text" id="userid" required>
+
+<label>Password</label>
+<input type="password" id="password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+<script>
+
+function loginUser(){
+
+var role=document.getElementById("role").value;
+
+if(role=="student"){
+window.location="student_dashboard.html";
+}
+
+else if(role=="teacher"){
+window.location="teacher_dashboard.html";
+}
+
+else if(role=="admin"){
+window.location="admin-dashboard.html";
+}
+
+return false;
+
+}
+
+</script>
+
+</body>
+</html>

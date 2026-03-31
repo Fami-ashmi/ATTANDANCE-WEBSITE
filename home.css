@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+     background-image: url("C:/Users/Surface/Documents/ATTANDANCE/mmm.jpeg");
+    background-size: cover;
+}
+
+header {
+    background: #637f9b;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8c9290;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+     background-image: url(C:/Users/Surface/Documents/ATTANDANCE/mmm.jpeg);
+    background-size: cover;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background: #2c3e50;
+    color: #e4e5e8;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e2e6ea;
+}
+
+.admin-btn {
+    background: #2c3e50;
+    color: white;
+}
+
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.feature-box {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration - QR Attendance</title>
+    <link rel="stylesheet" href="student-register.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <button onclick="goHome()">Home</button>
+    </header>
+
+    <div class="container">
+        <h2>Register Student</h2>
+
+        <form onsubmit="registerStudent(event)">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="text" id="studentId" placeholder="Student ID" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>AI</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>ME</option>
+                <option>Civil</option>
+            </select>
+
+            <select id="year" required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="student-register.js"></script>
+</body>
+</html>
